@@ -1,0 +1,247 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   ТЁМНАЯ ТЕМА (по умолчанию)
+══════════════════════════════════════════════════════════════ */
+:root {
+  /* Фон */
+  --bg:            #1e1e1e;
+  --bg-panel:      #252526;
+  --bg-card:       #252526;
+  --bg-elevated:   #2d2d2d;
+  --bg-input:      #3c3c3c;
+  --bg-hover:      rgba(90, 93, 94, 0.31);
+  --bg-active:     rgba(9, 71, 113, 0.85);
+  --bg-active-hover: rgba(9, 71, 113, 0.95);
+  --root-bg:       #1e1e2e;
+
+  /* Рамки */
+  --border:        #3c3c3c;
+  --border-subtle: #1a1a1a;
+  --border-mid:    #454545;
+
+  /* Текст */
+  --text:          #cccccc;
+  --text-dim:      #bbbfc1;
+  --text-muted:    #888888;
+  --text-faint:    #6b6b6b;
+
+  /* Акцент */
+  --accent:        #007acc;
+  --accent-hover:  #1177bb;
+  --accent-subtle: rgba(0, 122, 204, 0.12);
+  --accent-banner: #0e639c;
+
+  /* Таб-бар */
+  --tab-bar-bg:    #2d2d2d;
+  --tab-active-bg: #1e1e1e;
+  --tab-text:      #9d9d9d;
+  --tab-active-text: #ffffff;
+  --tab-border:    #252526;
+
+  /* AI-панель (правая/раскладная) */
+  --panel-bg:      #2c3e50;
+  --panel-border:  #34495e;
+  --panel-hover:   #34495e;
+  --panel-item:    #34495e;
+  --panel-item-hover: #45627a;
+  --panel-text:    rgba(255, 255, 255, 0.85);
+  --panel-text-muted: #aaaaaa;
+
+  /* Чат */
+  --chat-bg:          #1e1e2e;
+  --chat-header-bg:   #181825;
+  --chat-header-border: #313244;
+  --chat-msg-ai-bg:   #313244;
+  --chat-msg-user-bg: #89b4fa;
+  --chat-msg-user-text: #1e1e2e;
+  --chat-ai-text:     #cdd6f4;
+  --chat-input-bg:    #313244;
+  --chat-input-border: #45475a;
+  --chat-accent:      #89b4fa;
+  --chat-accent-hover: #b4befe;
+  --chat-muted:       #585b70;
+  --chat-faint:       #45475a;
+  --chat-hint-bg:     #313244;
+  --chat-source-bg:   #1e1e2e;
+
+  /* Правая мини-панель */
+  --mini-panel-bg:    #2d2d2d;
+  --mini-panel-border: #252526;
+  --mini-btn-bg:      #3c3c3c;
+  --mini-btn-border:  #454545;
+  --mini-btn-hover:   #4a4a4a;
+  --mini-btn-text:    #cccccc;
+
+  /* Статус */
+  --statusbar-bg: #007acc;
+  --err:     #f48771;
+  --ok:      #4caf6e;
+  --info:    #75beff;
+  --err-bg:  #3a1a1a;
+  --ok-bg:   #1a3a1a;
+  --info-bg: #1a2a3a;
+  --err-text:  #f48771;
+  --ok-text:   #89d185;
+  --info-text: #75beff;
+
+  /* Скроллбар */
+  --scrollbar-thumb: #45475a;
+  --scrollbar-hover: #585b70;
+
+  /* Редактор кода */
+  --code-bg:           #1e1e1e;
+  --code-text:         #d4d4d4;
+  --code-caret:        #aeafad;
+  --code-selection:    rgba(38, 79, 120, 0.8);
+  --code-linenums-bg:  #1e1e1e;
+  --code-linenum-text: #4a4a4a;
+  --code-linenum-border: #2d2d2d;
+  --code-keyword:   #569cd6;
+  --code-string:    #ce9178;
+  --code-number:    #b5cea8;
+  --code-comment:   #6a9955;
+  --code-function:  #dcdcaa;
+  --code-variable:  #9cdcfe;
+  --code-builtin:   #4ec9b0;
+  --code-tag:       #569cd6;
+  --code-attr:      #9cdcfe;
+  --code-literal:   #569cd6;
+  --code-meta:      #858585;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   СВЕТЛАЯ ТЕМА
+══════════════════════════════════════════════════════════════ */
+[data-theme="light"] {
+  /* Фон */
+  --bg:            #f5f5f5;
+  --bg-panel:      #f0f0f0;
+  --bg-card:       #ffffff;
+  --bg-elevated:   #ebebeb;
+  --bg-input:      #ffffff;
+  --bg-hover:      rgba(0, 0, 0, 0.06);
+  --bg-active:     rgba(26, 115, 232, 0.15);
+  --bg-active-hover: rgba(26, 115, 232, 0.22);
+  --root-bg:       #f0f0f0;
+
+  /* Рамки */
+  --border:        #d4d4d4;
+  --border-subtle: #e8e8e8;
+  --border-mid:    #cccccc;
+
+  /* Текст */
+  --text:          #333333;
+  --text-dim:      #555555;
+  --text-muted:    #777777;
+  --text-faint:    #999999;
+
+  /* Акцент */
+  --accent:        #1a73e8;
+  --accent-hover:  #1557b0;
+  --accent-subtle: rgba(26, 115, 232, 0.1);
+  --accent-banner: #1a73e8;
+
+  /* Таб-бар */
+  --tab-bar-bg:    #e8e8e8;
+  --tab-active-bg: #ffffff;
+  --tab-text:      #666666;
+  --tab-active-text: #202124;
+  --tab-border:    #d0d0d0;
+
+  /* AI-панель */
+  --panel-bg:      #f0f4f8;
+  --panel-border:  #d0dce8;
+  --panel-hover:   #e0e8f4;
+  --panel-item:    #dde4ee;
+  --panel-item-hover: #c8d4e8;
+  --panel-text:    #202124;
+  --panel-text-muted: #666666;
+
+  /* Чат */
+  --chat-bg:          #f5f7fa;
+  --chat-header-bg:   #eef0f5;
+  --chat-header-border: #d8dde8;
+  --chat-msg-ai-bg:   #e8edf8;
+  --chat-msg-user-bg: #1a73e8;
+  --chat-msg-user-text: #ffffff;
+  --chat-ai-text:     #202124;
+  --chat-input-bg:    #ffffff;
+  --chat-input-border: #d0d0d0;
+  --chat-accent:      #1a73e8;
+  --chat-accent-hover: #1557b0;
+  --chat-muted:       #777777;
+  --chat-faint:       #bbbbbb;
+  --chat-hint-bg:     #e8edf8;
+  --chat-source-bg:   #f0f4f8;
+
+  /* Правая мини-панель */
+  --mini-panel-bg:    #f5f5f5;
+  --mini-panel-border: #e0e0e0;
+  --mini-btn-bg:      #ffffff;
+  --mini-btn-border:  #dadce0;
+  --mini-btn-hover:   #f1f3f4;
+  --mini-btn-text:    #3c4043;
+
+  /* Статус */
+  --statusbar-bg: #1a73e8;
+  --err:     #d93025;
+  --ok:      #1e8e3e;
+  --info:    #1a73e8;
+  --err-bg:  rgba(255, 235, 233, 1);
+  --ok-bg:   rgba(230, 244, 234, 1);
+  --info-bg: rgba(232, 240, 254, 1);
+  --err-text:  #d93025;
+  --ok-text:   #1e8e3e;
+  --info-text: #1a73e8;
+
+  /* Скроллбар */
+  --scrollbar-thumb: #c0c0c0;
+  --scrollbar-hover: #a0a0a0;
+
+  /* Редактор кода */
+  --code-bg:           #ffffff;
+  --code-text:         #000000;
+  --code-caret:        #000000;
+  --code-selection:    rgba(0, 120, 215, 0.2);
+  --code-linenums-bg:  #f8f8f8;
+  --code-linenum-text: #999999;
+  --code-linenum-border: #e8e8e8;
+  --code-keyword:   #0000ff;
+  --code-string:    #a31515;
+  --code-number:    #098658;
+  --code-comment:   #008000;
+  --code-function:  #795e26;
+  --code-variable:  #001080;
+  --code-builtin:   #267f99;
+  --code-tag:       #800000;
+  --code-attr:      #e50000;
+  --code-literal:   #0000ff;
+  --code-meta:      #808080;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  background: var(--root-bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-hover); }

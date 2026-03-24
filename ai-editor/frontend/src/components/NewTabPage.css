@@ -1,0 +1,233 @@
+.new-tab-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  gap: 12px;
+  background: var(--bg);
+  padding: 40px 20px;
+  box-sizing: border-box;
+  user-select: none;
+  overflow-y: auto;
+  transition: background 0.2s;
+}
+
+.ntp-container {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.ntp-logo {
+  opacity: 0.8;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.ntp-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.ntp-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+  letter-spacing: -0.3px;
+  font-family: 'Segoe UI', -apple-system, sans-serif;
+}
+
+.ntp-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: center;
+  max-width: 380px;
+  line-height: 1.6;
+}
+
+/* ── Действия ──────────────────────────────────────────────────── */
+.ntp-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.ntp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid var(--border-mid);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.ntp-btn:hover {
+  background: var(--bg-hover);
+  border-color: var(--text-muted);
+  color: var(--text);
+}
+
+.ntp-btn--primary {
+  background: var(--accent-banner);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.ntp-btn--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.ntp-btn--small {
+  padding: 6px 16px;
+  font-size: 13px;
+  flex: 1;
+  border-radius: 4px;
+}
+
+.ntp-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-mid);
+  border-radius: 6px;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.ntp-input {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-mid);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  outline: none;
+}
+
+.ntp-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-subtle);
+}
+
+.ntp-form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ntp-error {
+  font-size: 12px;
+  color: var(--err);
+  padding: 6px 10px;
+  background: var(--err-bg);
+  border-radius: 3px;
+  border-left: 2px solid var(--err);
+}
+
+/* ── Проекты ───────────────────────────────────────────────────── */
+.ntp-projects {
+  padding: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-mid);
+  border-radius: 6px;
+}
+
+.ntp-projects-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+  letter-spacing: 0.05em;
+}
+
+.ntp-projects-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ntp-project-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--bg-input);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.ntp-project-item:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+
+/* ── Справка ───────────────────────────────────────────────────── */
+.ntp-help {
+  padding: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-mid);
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.8;
+}
+
+.ntp-help h2 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+  letter-spacing: 0.05em;
+}
+
+.ntp-help ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ntp-help li {
+  padding-left: 8px;
+  border-left: 2px solid var(--border-mid);
+}
+
+.ntp-help strong {
+  color: var(--text);
+  font-weight: 600;
+}

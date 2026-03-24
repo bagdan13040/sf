@@ -1,0 +1,16 @@
+
+.mdl-root { display: flex; flex-direction: column; gap: 8px; }
+.mdl-p { margin: 0; }
+.mdl-h1, .mdl-h2, .mdl-h3, .mdl-h4, .mdl-h5, .mdl-h6 { margin: 6px 0 2px; font-weight: 600; }
+.mdl-h1 { font-size: 18px; }
+.mdl-h2 { font-size: 16px; }
+.mdl-h3 { font-size: 15px; }
+.mdl-h4 { font-size: 14px; }
+.mdl-h5 { font-size: 13px; }
+.mdl-h6 { font-size: 12px; }
+.mdl-ul, .mdl-ol { margin: 0 0 0 18px; padding: 0; }
+.mdl-ul li, .mdl-ol li { margin: 2px 0; }
+.mdl-pre { margin: 0; background: var(--bg-input); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; overflow-x: auto; }
+.mdl-code { font-family: 'Consolas', 'Cascadia Code', 'Fira Code', monospace; font-size: 12px; white-space: pre; }
+.mdl-inline-code { font-family: 'Consolas', 'Cascadia Code', 'Fira Code', monospace; font-size: 12px; background: var(--bg-elevated); padding: 1px 4px; border-radius: 4px; border: 1px solid var(--border); }
+.mdl-link { color: var(--accent); text-decoration: underline; }

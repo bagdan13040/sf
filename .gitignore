@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+# Logs
+*.log
+backend.out
+backend.err
+tauri.out
+tauri.err
+# Node
+node_modules/
+ai-editor/frontend/node_modules/
+ai-editor/frontend/.vite
+ai-editor/frontend/dist
+# Tauri
+**/target/
+# Editor temp
+*.swp
+*.tmp
+#ad d
+ai-editor-recovery/

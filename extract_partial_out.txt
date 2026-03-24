@@ -1,0 +1,12 @@
+
+=== backend/api/plagiarism.py ===
+  Line 3797: lines 1-50
+  Reconstructed: 1487 bytes, 50 lines
+  Saved to E:/sf1/ai-editor-recovery\backend\api\plagiarism.py
+
+=== frontend/src/components/FileExplorer.css ===
+  Line 1966: lines 1-30
+  Line 1969: lines 30-229
+  Line 1972: lines 229-298
+  Reconstructed: 5903 bytes, 298 lines
+  Saved to E:/sf1/ai-editor-recovery\frontend\src\components\FileExplorer.css

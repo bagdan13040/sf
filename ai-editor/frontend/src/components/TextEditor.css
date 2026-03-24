@@ -1,0 +1,283 @@
+.te-root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: var(--code-bg);
+  font-family: 'Consolas', 'Cascadia Code', 'Fira Code', 'Menlo', monospace;
+  transition: background 0.2s;
+}
+
+/* ── Состояния ─────────────────────────────────────────────────── */
+.te-state {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.te-loading { color: var(--text-muted); }
+.te-error   { color: var(--err); }
+
+/* ── Шапка ─────────────────────────────────────────────────────── */
+.te-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.te-fname {
+  font-size: 13px;
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.te-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e6b450;
+  flex-shrink: 0;
+}
+
+.te-lang {
+  font-size: 11px;
+  color: var(--accent);
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-subtle);
+  border-radius: 3px;
+  padding: 1px 7px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.te-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.te-status {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: 'Segoe UI', sans-serif;
+}
+.te-status--ok  { color: var(--ok); }
+.te-status--err { color: var(--err); }
+
+.te-save-btn {
+  font-size: 12px;
+  padding: 3px 12px;
+  background: var(--accent-banner);
+  border: 1px solid var(--accent);
+  border-radius: 3px;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.15s;
+}
+.te-save-btn:hover:not(:disabled) { background: var(--accent-hover); }
+.te-save-btn--dim {
+  background: transparent;
+  border-color: var(--border-mid);
+  color: var(--text-muted);
+}
+.te-save-btn:disabled { cursor: default; }
+
+/* ── Тело редактора ─────────────────────────────────────────────── */
+.te-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.te-lines {
+  width: 48px;
+  min-width: 48px;
+  overflow: hidden;
+  background: var(--code-linenums-bg);
+  border-right: 1px solid var(--code-linenum-border);
+  padding: 10px 0;
+  text-align: right;
+  user-select: none;
+}
+
+.te-line-num {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--code-linenum-text);
+  padding-right: 10px;
+  white-space: nowrap;
+}
+
+.te-textarea {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--code-text);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 10px 14px;
+  tab-size: 2;
+  overflow: auto;
+  caret-color: var(--code-caret);
+  z-index: 2;
+}
+
+.te-textarea::selection { background: var(--code-selection); }
+
+.te-editor-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.te-highlight {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--code-bg);
+  border: none;
+  overflow: auto;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre;
+  word-wrap: normal;
+  pointer-events: none;
+  tab-size: 2;
+  color: transparent;
+  z-index: 1;
+}
+
+.te-highlight code {
+  background: none !important;
+  padding: 0 !important;
+  color: inherit;
+}
+
+/* ── Статусбар ─────────────────────────────────────────────────── */
+.te-statusbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 2px 14px;
+  background: var(--statusbar-bg);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  flex-shrink: 0;
+}
+
+/* ── Highlight.js тема ────────────────────────────────────────── */
+/* ── Ghost-text оверлей ─────────────────────────────────────────── */
+.te-ghost-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  overflow: auto;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre;
+  word-wrap: normal;
+  pointer-events: none;
+  tab-size: 2;
+  z-index: 3;
+}
+
+.te-ghost-spacer {
+  visibility: hidden;
+}
+
+.te-ghost-text {
+  color: var(--text-muted);
+  opacity: 0.5;
+  font-style: italic;
+}
+
+.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 0;
+  background: transparent;
+  color: var(--code-text);
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-section,
+.hljs-link {
+  color: var(--code-keyword);
+}
+
+.hljs-literal { color: var(--code-literal); }
+
+.hljs-number,
+.hljs-attr {
+  color: var(--code-number);
+}
+
+.hljs-string,
+.hljs-title,
+.hljs-type {
+  color: var(--code-string);
+}
+
+.hljs-symbol,
+.hljs-bullet,
+.hljs-subst {
+  color: var(--code-text);
+}
+
+.hljs-class,
+.hljs-function {
+  color: var(--code-function);
+}
+
+.hljs-params,
+.hljs-attr {
+  color: var(--code-variable);
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--code-comment);
+  font-style: italic;
+}
+
+.hljs-meta { color: var(--code-meta); }
+.hljs-strong { font-weight: bold; }
+.hljs-emphasis { font-style: italic; }
+
+.hljs-name,
+.hljs-variable,
+.hljs-title {
+  color: var(--code-variable);
+}
+
+.hljs-tag { color: var(--code-tag); }
+.hljs-attr { color: var(--code-attr); }
+.hljs-built_in { color: var(--code-builtin); }
