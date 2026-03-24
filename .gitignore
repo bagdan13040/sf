@@ -19,6 +19,8 @@ ai-editor/frontend/.vite
 ai-editor/frontend/dist
 # Tauri
 **/target/
+# Secrets
+search_agent/.env
 # Editor temp
 *.swp
 *.tmp

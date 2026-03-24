@@ -2,9 +2,12 @@
 Генерация ответа через OpenRouter (xiaomi/mimo-v2-flash).
 """
 
+import os
 from openai import OpenAI
 
-OPENROUTER_KEY = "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"
+OPENROUTER_KEY = os.getenv("OPENROUTER_KEY" )
+if not OPENROUTER_KEY:
+    raise RuntimeError("OpenRouter key is missing; set OPENROUTER_KEY environment variable")
 DEFAULT_MODEL = "xiaomi/mimo-v2-flash"
 AVAILABLE_MODELS = {
     "xiaomi/mimo-v2-flash",
